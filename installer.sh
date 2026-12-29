@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='5.2'
-changelog='Fix Export Channels'
+version='5.3'
+changelog='Fixed flickering on OpenPLi: opaque backgrounds already in the right size'
 
 TMPPATH=/tmp/XCplugin-install
 FILEPATH=/tmp/XCplugin-main.tar.gz

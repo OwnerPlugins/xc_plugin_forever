@@ -9,7 +9,7 @@
 		<convert type="ClockToText">Format %A %d %B %H:%M:%S</convert>
 	</widget>
 	<widget name="menulist" position="158,155" size="1141,513" foregroundColor="#a0a0a0" backgroundColor="#10000000" enableWrapAround="1" scrollbarMode="showOnDemand" selectionPixmap="/usr/lib/enigma2/python/Plugins/Extensions/XCplugin/skin/fhd/slider.png" transparent="1" zPosition="2" />
-	<widget name="poster" position="1365,150" size="308,423" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/XCplugin/skin/fhd/iptvlogo.jpg" alphatest="blend" zPosition="2" />
+	<widget name="poster" position="1365,150" size="308,423" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/XCplugin/skin/fhd/iptvlogo.jpg" alphatest="off" zPosition="2" />
 	<widget name="version" position="192,128" size="310,28" halign="left" font="Regular;22" foregroundColor="yellow" backgroundColor="#000000" transparent="1" zPosition="6" />
 	<eLabel position="153,677" size="1565,8" backgroundColor="#202020" zPosition="1" />
 	<widget source="description" render="xcRunningText" position="153,692" size="1151,278" font="Regular;28" foregroundColor="#ffb75b" backgroundColor="#101010" halign="center" transparent="1" zPosition="4" options="movetype=running,startpoint=0,direction=top,steptime=80,repeat=0,always=0,oneshot=0,startdelay=6000,wrap=1" />
