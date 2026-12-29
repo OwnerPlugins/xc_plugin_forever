@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='5.6'
-changelog='- Fixed crash in some languages caused by broken translations'
+version='5.7'
+changelog='- Translations repaired: no more crashes in some languages\n- Plugin much smaller: damaged language files removed'
 
 TMPPATH=/tmp/XCplugin-install
 FILEPATH=/tmp/XCplugin-main.tar.gz
