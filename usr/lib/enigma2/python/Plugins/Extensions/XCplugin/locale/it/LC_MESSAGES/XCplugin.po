@@ -1,3 +1,4 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: xc-plugin\n"
@@ -13,7 +14,6 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.8\n"
 "X-Poedit-Basepath: ../../..\n"
-"X-Poedit-SourceCharset: UTF-8\n"
 "X-Poedit-SearchPath-0: plugin.py\n"
 "X-Poedit-SearchPath-1: xcConfig.py\n"
 "X-Poedit-SearchPath-2: xcEpg.py\n"
@@ -26,9 +26,10 @@ msgstr ""
 "X-Poedit-SearchPath-9: xcShared.py\n"
 "X-Poedit-SearchPath-10: xcSkin.py\n"
 "X-Poedit-SearchPath-11: xcTask.py\n"
+"X-Poedit-SourceCharset: UTF-8\n"
 
 msgid "%s"
-msgstr "%S"
+msgstr "%s"
 
 msgid "%s NOT DETECTED!"
 msgstr "%s NON RILEVATO!"
@@ -314,11 +315,15 @@ msgstr "Esporta il file m3u in Bouquet .tv\\\\\\\\\\\\\\\\n"
 msgid "FAILED"
 msgstr "FALLITO"
 
-msgid "Failed to fetch update information. Please check your internet connection."
-msgstr "Impossibile recuperare le informazioni di aggiornamento. Controlla la tua connessione Internet."
+msgid ""
+"Failed to fetch update information. Please check your internet connection."
+msgstr ""
+"Impossibile recuperare le informazioni di aggiornamento. Controlla la tua "
+"connessione Internet."
 
 msgid "Failed to parse update information. Please try again later."
-msgstr "Impossibile analizzare le informazioni di aggiornamento. Riprova più tardi."
+msgstr ""
+"Impossibile analizzare le informazioni di aggiornamento. Riprova più tardi."
 
 msgid "File Unknow!!!"
 msgstr "File Unknow!!!"
@@ -1059,7 +1064,6 @@ msgstr "attendere prego..."
 #~ msgstr "Download ripetuto: {}"
 
 #, fuzzy
-#~| msgid "File not found!"
 #~ msgid "File non trovato!"
 #~ msgstr "File non trovato!"
 
