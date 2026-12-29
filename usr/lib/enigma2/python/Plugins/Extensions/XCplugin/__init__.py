@@ -38,13 +38,14 @@ from Tools.Directories import resolveFilename, SCOPE_PLUGINS
 
 # Local package imports
 from .addons import Utils
+from .safe_text import checked
 
 
 __author__ = "Lululla"
 __email__ = "ekekaz@gmail.com"
 __copyright__ = 'Copyright (c) 2024 Lululla'
 __license__ = "GPL-v2"
-currversion = '5.5'
+currversion = '5.6'
 __version__ = currversion
 version = "XC Forever V.%s" % __version__
 plugin_path = resolveFilename(
@@ -94,12 +95,13 @@ def localeInit():
 
 if isDreamOS:
     def _(txt):
-        return dgettext(PluginLanguageDomain, txt) if txt else ""
+        return checked(txt, dgettext(
+            PluginLanguageDomain, txt)) if txt else ""
 else:
     def _(txt):
         translated = dgettext(PluginLanguageDomain, txt)
         if translated:
-            return translated
+            return checked(txt, translated)
         else:
             print(("[%s] fallback to default translation for %s" %
                   (PluginLanguageDomain, txt)))

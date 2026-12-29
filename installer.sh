@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='5.5'
-changelog='- Popup when a new version is available\n- Update repaired'
+version='5.6'
+changelog='- Fixed crash in some languages caused by broken translations'
 
 TMPPATH=/tmp/XCplugin-install
 FILEPATH=/tmp/XCplugin-main.tar.gz

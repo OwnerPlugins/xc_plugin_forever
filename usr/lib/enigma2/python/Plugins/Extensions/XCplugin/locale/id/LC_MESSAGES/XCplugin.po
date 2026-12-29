@@ -1,3 +1,4 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: enigma 2\n"
@@ -13,9 +14,9 @@ msgstr ""
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 msgid "%s"
-msgstr "%S"
+msgstr "%s"
 
 msgid "%s NOT DETECTED!"
 msgstr "%s TIDAK TERDETEKSI!"
@@ -115,7 +116,8 @@ msgid "Configure every interval of hours from now"
 msgstr "Konfigurasikan setiap interval jam dari sekarang"
 
 msgid "Configure name of exported bouquet. Default is myBouquet"
-msgstr "Konfigurasikan nama buket yang diekspor. Standarnya adalah Bouquet saya"
+msgstr ""
+"Konfigurasikan nama buket yang diekspor. Standarnya adalah Bouquet saya"
 
 msgid "Configure service Reference Dvb-Iptv-Gstreamer-Exteplayer3"
 msgstr "Konfigurasikan layanan Referensi Dvb-Iptv-Gstreamer-Exteplayer3"
@@ -127,7 +129,8 @@ msgid "Configure the type of conversion in the favorite list"
 msgstr "Konfigurasikan jenis konversi dalam daftar favorit"
 
 msgid "Configure to place the bouquets of the converted lists"
-msgstr "Konfigurasikan untuk menempatkan karangan bunga dari daftar yang dikonversi"
+msgstr ""
+"Konfigurasikan untuk menempatkan karangan bunga dari daftar yang dikonversi"
 
 msgid "Configure type of download movie: JobManager/Direct."
 msgstr "Konfigurasikan jenis film unduhan: JobManager/Direct."
@@ -301,8 +304,10 @@ msgstr "Ekspor file m3u ke Bouquet .tv\\\\\\\\\\\\\\\\n"
 msgid "FAILED"
 msgstr "GAGAL"
 
-msgid "Failed to fetch update information. Please check your internet connection."
-msgstr "Gagal mengambil informasi pembaruan. Silakan periksa koneksi internet Anda."
+msgid ""
+"Failed to fetch update information. Please check your internet connection."
+msgstr ""
+"Gagal mengambil informasi pembaruan. Silakan periksa koneksi internet Anda."
 
 msgid "Failed to parse update information. Please try again later."
 msgstr "Gagal mengurai informasi pembaruan. Silakan coba lagi nanti."
@@ -462,7 +467,8 @@ msgid "No Video to Download/Record!!"
 msgstr "Tidak Ada Video untuk Diunduh/Rekam!!"
 
 msgid "No data or playlist not compatible with XCplugin."
-msgstr "Tidak ada data atau daftar putar yang tidak kompatibel dengan XCplugin."
+msgstr ""
+"Tidak ada data atau daftar putar yang tidak kompatibel dengan XCplugin."
 
 msgid "No movie selected!"
 msgstr "Tidak ada film yang dipilih!"

@@ -28,6 +28,7 @@ from Tools.Directories import (resolveFilename, SCOPE_PLUGINS)
 import gettext
 import os
 from os import environ as os_environ
+from ..safe_text import checked
 installer_url = 'aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0JlbGZhZ29yMjAwNS94Y19wbHVnaW5fZm9yZXZlci9tYWluL2luc3RhbGxlci5zaA=='
 developer_url = 'aHR0cHM6Ly9hcGkuZ2l0aHViLmNvbS9yZXBvcy9CZWxmYWdvcjIwMDUveGNfcGx1Z2luX2ZvcmV2ZXI='
 AgentRequest = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.3'
@@ -70,12 +71,13 @@ def localeInit():
 
 if isDreamOS:
     def _(txt):
-        return gettext.dgettext(PluginLanguageDomain, txt) if txt else ""
+        return checked(txt, gettext.dgettext(
+            PluginLanguageDomain, txt)) if txt else ""
 else:
     def _(txt):
         translated = gettext.dgettext(PluginLanguageDomain, txt)
         if translated:
-            return translated
+            return checked(txt, translated)
         else:
             print(("[%s] fallback to default translation for %s" %
                   (PluginLanguageDomain, txt)))
