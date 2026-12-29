@@ -59,7 +59,7 @@
 	</widget>
 	<!-- Poster -->
 	<ePixmap position="2080,632" size="414,574" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/XCplugin/skin/uhd/grid.png" alphatest="blend" zPosition="5" />
-	<widget name="poster" position="2087,640" size="399,547" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/XCplugin/skin/uhd/iptvlogo_399x547.jpg" scale="1" zPosition="2" transparent="1" />
+	<widget name="poster" position="2087,640" size="399,547" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/XCplugin/skin/uhd/iptvlogo.jpg" scale="1" zPosition="2" transparent="1" />
 	<!-- PlayerKeys  FW -->
 	<ePixmap position="1420,1134" size="58,40" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/XCplugin/skin/uhd/ff.png" zPosition="-1" />
 	<eLabel text="   (+10s)" position="1492,1130" size="210,47" font="Regular;43" foregroundColor="#ffff00" backgroundColor="#10000000" transparent="1" zPosition="1" />

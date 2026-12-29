@@ -10,7 +10,7 @@
 		<convert type="ClockToText">Format %A %d %B %H:%M:%S</convert>
 	</widget>
 	<!-- Poster -->
-	<ePixmap position="1054,187" size="411,564" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/XCplugin/skin/uhd/iptvlogo_411x564.jpg" scale="1" alphatest="off" zPosition="1" />
+	<ePixmap position="1054,187" size="411,564" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/XCplugin/skin/uhd/iptvlogo.jpg" scale="1" alphatest="off" zPosition="1" />
 	<widget name="helpdesc" position="294,180" font="Regular;40" size="1004,1120" halign="left" foregroundColor="#ffffff" backgroundColor="#101010" transparent="1" zPosition="1" />
 	<widget name="helpdesc2" position="298,1169" font="Regular;40" size="1067,95" halign="left" foregroundColor="#ffff00" backgroundColor="#101010" transparent="1" zPosition="2" valign="bottom" />
 	<!-- Buttons Colors -->

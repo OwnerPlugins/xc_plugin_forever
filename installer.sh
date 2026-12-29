@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='5.3'
-changelog='Fixed flickering on OpenPLi: opaque backgrounds already in the right size'
+version='5.4'
+changelog='Fixed flickering on OpenPLi; original pictures restored'
 
 TMPPATH=/tmp/XCplugin-install
 FILEPATH=/tmp/XCplugin-main.tar.gz
