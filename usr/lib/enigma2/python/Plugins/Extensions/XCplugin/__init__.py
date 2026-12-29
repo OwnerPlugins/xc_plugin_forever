@@ -44,14 +44,14 @@ __author__ = "Lululla"
 __email__ = "ekekaz@gmail.com"
 __copyright__ = 'Copyright (c) 2024 Lululla'
 __license__ = "GPL-v2"
-currversion = '5.4'
+currversion = '5.5'
 __version__ = currversion
 version = "XC Forever V.%s" % __version__
 plugin_path = resolveFilename(
     SCOPE_PLUGINS,
     "Extensions/{}".format('XCplugin'))
-installer_url = 'https://raw.githubusercontent.com/Belfagor2005/xc_plugin_forever/main/installer.sh=='
-developer_url = 'aHR0cHM6Ly9hcGkuZ2l0aHViLmNvbS9yZXBvcy9CZWxmYWdvcjIwMDUveGNfcGx1Z2luX2ZvcmV2ZXI='
+installer_url = 'aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL093bmVyUGx1Z2lucy94Y19wbHVnaW5fZm9yZXZlci9tYWluL2luc3RhbGxlci5zaA=='
+developer_url = 'aHR0cHM6Ly9hcGkuZ2l0aHViLmNvbS9yZXBvcy9Pd25lclBsdWdpbnMveGNfcGx1Z2luX2ZvcmV2ZXI='
 AgentRequest = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.3'
 PluginLanguageDomain = 'XCplugin'
 PluginLanguagePath = join(plugin_path, 'locale')

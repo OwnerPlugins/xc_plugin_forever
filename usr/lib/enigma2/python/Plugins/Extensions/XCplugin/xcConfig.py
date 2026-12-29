@@ -62,6 +62,7 @@ from . import _, version
 from .addons.NewOeSk import ctrlSkin
 from .addons.modul import globalsxp
 from .xcHelp import xc_help
+from .updater import settings as updates
 from .xcSkin import skin_path
 
 
@@ -549,6 +550,11 @@ class xc_config(Screen, ConfigListScreen):
                 _("Link in Main Menu "),
                 cfg.strtmain,
                 (_("Display XCplugin in Main Menu"))))
+        self.list.append(
+            getConfigListEntry(
+                _("Notify new versions "),
+                updates.notify,
+                (_("Show a popup when a new version of the plugin is available"))))
 
         self["config"].list = self.list
         self["config"].l.setList(self.list)

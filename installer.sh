@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='5.4'
-changelog='Fixed flickering on OpenPLi; original pictures restored'
+version='5.5'
+changelog='- Popup when a new version is available\n- Update repaired'
 
 TMPPATH=/tmp/XCplugin-install
 FILEPATH=/tmp/XCplugin-main.tar.gz

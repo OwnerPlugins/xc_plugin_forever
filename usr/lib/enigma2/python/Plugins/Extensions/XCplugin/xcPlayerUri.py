@@ -1360,7 +1360,6 @@ class xc_Play(Screen):
 
     def downloadz(self):
         if self.downloading:
-            from .downloader2 import imagedownloadScreen
             Utils.OnclearMem()
             self.session.open(
                 imagedownloadScreen,

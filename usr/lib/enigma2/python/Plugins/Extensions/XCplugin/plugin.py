@@ -76,6 +76,7 @@ from .xcPlayerUri import aspect_manager, xc_Play
 from .xcShared import autostart
 from .xcSkin import skin_path, xcm3ulistEntry, xcM3UList
 from .xcTask import xc_StreamTasks
+from .updater import UpdateNotifier
 
 
 # global fixed
@@ -149,6 +150,7 @@ class xc_home(Screen):
         )
         self.onFirstExecBegin.append(self.check_dependencies)
         self.onLayoutFinish.append(self.updateMenuList)
+        self.onLayoutFinish.append(UpdateNotifier(self).start)
 
     def check_dependencies(self):
         dependencies = True

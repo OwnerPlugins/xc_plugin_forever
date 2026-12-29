@@ -30,7 +30,7 @@ from __future__ import print_function
 import codecs
 from datetime import datetime
 from json import loads
-from os.path import exists, join
+from os.path import join
 
 # Third-party imports
 from six import PY2, PY3, text_type
@@ -40,12 +40,10 @@ from Components.ActionMap import ActionMap
 from Components.Label import Label
 from Screens.MessageBox import MessageBox
 from Screens.Screen import Screen
-from enigma import eTimer
 
 # Local package imports
 from . import (
     _,
-    currversion,
     developer_url,
     installer_url,
     paypal,
@@ -78,7 +76,6 @@ class xc_help(Screen):
                 self.setTitle(_('%s') % 'HELP MENU')
             except BaseException:
                 pass
-        self.Update = False
         self["version"] = Label(version)
         self["key_red"] = Label(_("Back"))
         self["key_green"] = Label(_("Config"))
@@ -112,127 +109,7 @@ class xc_help(Screen):
             },
             -1
         )
-        self.timer = eTimer()
-        if exists('/usr/bin/apt-get'):
-            self.timer_conn = self.timer.timeout.connect(self.check_vers)
-        else:
-            self.timer.callback.append(self.check_vers)
-        self.timer.start(500, 1)
         self.onLayoutFinish.append(self.finishLayout)
-
-    def check_vers(self):
-        remote_version = "0.0"
-        remote_changelog = ""
-        page = ""
-
-        try:
-            # Decode the URL and download the page
-            decoded_url = Utils.b64decoder(installer_url)
-            req = Request(decoded_url, headers={"User-Agent": "Mozilla/5.0"})
-            page = urlopen(req).read().decode("utf-8")
-            print("[INFO] Downloaded update info from: " + decoded_url)
-        except Exception as e:
-            print("[ERROR] Unable to fetch version info: " + str(e))
-            return
-
-        if page:
-            version_line = next((line for line in page.split(
-                "\n") if line.startswith("version=")), None)
-            changelog_line = next((line for line in page.split(
-                "\n") if line.startswith("changelog=")), None)
-
-            if version_line:
-                try:
-                    remote_version = version_line.split("'")[1]
-                except BaseException:
-                    remote_version = version_line.split(
-                        "=")[1].strip().strip("'").strip('"')
-
-            if changelog_line:
-                try:
-                    remote_changelog = changelog_line.split("'")[1]
-                except BaseException:
-                    remote_changelog = changelog_line.split(
-                        "=")[1].strip().strip("'").strip('"')
-
-        self.new_version = remote_version
-        self.new_changelog = remote_changelog
-
-        print(
-            "[DEBUG] Local version: " +
-            currversion +
-            ", Remote version: " +
-            self.new_version)
-
-        try:
-            local_tuple = tuple(map(int, currversion.split(".")))
-            remote_tuple = tuple(map(int, self.new_version.split(".")))
-
-            if local_tuple < remote_tuple:
-                self.Update = True
-                self.show_update_message()
-                print(
-                    "[INFO] Update available: " +
-                    currversion +
-                    " -> " +
-                    self.new_version)
-            else:
-                print("[INFO] Plugin is up to date")
-
-        except Exception as e:
-            print("[ERROR] Version comparison failed: " + str(e))
-            if currversion < self.new_version:
-                self.Update = True
-                self.show_update_message()
-                print(
-                    "[FALLBACK] Update available: " +
-                    currversion +
-                    " -> " +
-                    self.new_version)
-
-    def show_update_message(self):
-        """Mostra un MessageBox con le informazioni sull'aggiornamento"""
-        if self.session.current_dialog and getattr(
-                self.session.current_dialog, "isModal", lambda: False)():
-            self.session.open(
-                MessageBox,
-                _("New version %s available\n\nChangelog: %s\n\nPress the green button to start the update.") %
-                (self.new_version,
-                    self.new_changelog),
-                MessageBox.TYPE_INFO,
-                timeout=10)
-        else:
-            self.session.open(
-                MessageBox,
-                _("New version %s available\n\nChangelog: %s") % (
-                    self.new_version, self.new_changelog
-                ),
-                MessageBox.TYPE_INFO,
-                timeout=10
-            )
-            print("Cannot open modal MessageBox. The current screen is not modal.")
-
-            # self["key_green"].setText(_("Update"))
-            self['key_yellow'].show()
-            self['key_green'].show()
-
-    def update_me(self):
-        if self.Update:
-            message = _("New version %s is available.\n\nChangelog: %s\n\nDo you want to install it now?") % (
-                self.new_version, self.new_changelog)
-            self.session.openWithCallback(
-                self.install_update,
-                MessageBox,
-                message,
-                MessageBox.TYPE_YESNO
-            )
-        else:
-            self.session.open(
-                MessageBox,
-                _("Congrats! You already have the latest version..."),
-                MessageBox.TYPE_INFO,
-                timeout=10
-            )
 
     def update_dev(self):
         try:
