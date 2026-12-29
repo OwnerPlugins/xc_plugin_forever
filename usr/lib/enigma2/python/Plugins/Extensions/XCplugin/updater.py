@@ -65,7 +65,9 @@ def versionTuple(version):
 
 def parseVersion(text):
     found = search(
-        r"^(?:__version__|currversion)\s*=\s*['\"]([0-9][0-9.]*)['\"]", text, M)
+        r"^(?:__version__|currversion)\s*=\s*['\"]([0-9][0-9.]*)['\"]",
+        text,
+        M)
     if not found:
         raise Exception("version not found")
     return found.group(1)
